@@ -1,0 +1,1 @@
+This project is a Rain Prediction model that uses machine learning to analyze weather data. The goal is to predict rainfall based on historical climate data. The project includes data cleaning, model training, and a web interface to display predictions
